@@ -13,7 +13,7 @@
         };
       };
 
-      folding = true;
+      folding.enable = true;
       nixvimInjections = true;
       grammarPackages = pkgs.vimPlugins.nvim-treesitter.allGrammars;
     };
